@@ -97,7 +97,7 @@ for (const e of EV) {
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function head(html, p) {
   const ldAll = { '@context': 'https://schema.org', '@graph': [ORG, WEB, ...p.ld] };
-  const ogImg = p.img ? SITE + p.img : SITE + '/img/share.jpg';
+  const ogImg = p.img ? SITE + p.img : SITE + '/img/share-coffee.jpg';
   const sets = [
     [/<title>[\s\S]*?<\/title>/, `<title>${esc(p.title)}</title>`],
     [/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(p.desc)}">`],
