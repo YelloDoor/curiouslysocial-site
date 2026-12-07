@@ -97,7 +97,7 @@ for (const e of EV) {
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function head(html, p) {
   const ldAll = { '@context': 'https://schema.org', '@graph': [ORG, WEB, ...p.ld] };
-  const ogImg = p.img ? SITE + p.img : SITE + '/img/share.jpg';
+  const ogImg = SITE + '/img/share-logo.jpg';
   const sets = [
     [/<title>[\s\S]*?<\/title>/, `<title>${esc(p.title)}</title>`],
     [/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(p.desc)}">`],
@@ -113,7 +113,6 @@ function head(html, p) {
   ];
   for (const [re, to] of sets) { if (!re.test(html)) throw new Error('head tag missing: ' + re); html = html.replace(re, () => to); }
   if (!p.img) html = html.replace(/<meta property="og:image:width"[^>]*><meta property="og:image:height"[^>]*>/, m => m);
-  else html = html.replace(/<meta property="og:image:width"[^>]*><meta property="og:image:height"[^>]*>\n?/, '');
   return html;
 }
 function render(p) {
