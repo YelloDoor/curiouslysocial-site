@@ -64,11 +64,11 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 
 const PAGES = [
   { key: 'home', block: 'home', url: '/', title: 'Sacramento Social Club for Women in Midlife | Curiously Social',
-    desc: 'Make new friends in Sacramento. A private members community for women in midlife, with intimate dinners, workshops and wellness experiences.', ld: [] },
+    desc: 'Make new girlfriends in Sacramento. A safe, welcoming community for women 40+ looking for connection, with dinners, workshops and wellness.', ld: [] },
   { key: 'events', block: 'events', url: '/experiences/', title: "Women's Events and Experiences in Sacramento | Curiously Social",
     desc: 'Things to do in Sacramento for women in midlife: workshops, wellness mornings, intimate dinners and nights out. Guests welcome at select experiences.', ld: [crumbs([['Home', '/'], ['Experiences', '/experiences/']])] },
   { key: 'membership', block: 'membership', url: '/membership/', title: 'Membership Pricing | Curiously Social Sacramento',
-    desc: "Curiously Social memberships for women in midlife in the Sacramento area: Curious $80, Social $160 and Inner Circle $240 a month. See what's included.", ld: [crumbs([['Home', '/'], ['Membership', '/membership/']])] },
+    desc: "Curiously Social memberships for women in midlife in the Sacramento area: Curious $99, Social $195 and Inner Circle $295 a month. See what's included.", ld: [crumbs([['Home', '/'], ['Membership', '/membership/']])] },
   { key: 'story', block: 'story', url: '/our-story/', title: 'Our Story | Curiously Social, Sacramento',
     desc: 'Why Shereen Darwish started Curiously Social: a move, an empty house, one friend in town and breast cancer. A community for women in midlife.', ld: [crumbs([['Home', '/'], ['Our story', '/our-story/']])] },
   { key: 'apply', block: 'apply', url: '/apply/', title: 'Apply to Join | Curiously Social Sacramento',
@@ -97,7 +97,7 @@ for (const e of EV) {
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 function head(html, p) {
   const ldAll = { '@context': 'https://schema.org', '@graph': [ORG, WEB, ...p.ld] };
-  const ogImg = p.img ? SITE + p.img : SITE + '/img/share.jpg';
+  const ogImg = SITE + '/img/share-logo.jpg';
   const sets = [
     [/<title>[\s\S]*?<\/title>/, `<title>${esc(p.title)}</title>`],
     [/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(p.desc)}">`],
@@ -113,7 +113,6 @@ function head(html, p) {
   ];
   for (const [re, to] of sets) { if (!re.test(html)) throw new Error('head tag missing: ' + re); html = html.replace(re, () => to); }
   if (!p.img) html = html.replace(/<meta property="og:image:width"[^>]*><meta property="og:image:height"[^>]*>/, m => m);
-  else html = html.replace(/<meta property="og:image:width"[^>]*><meta property="og:image:height"[^>]*>\n?/, '');
   return html;
 }
 function render(p) {
