@@ -68,7 +68,7 @@ const PAGES = [
   { key: 'events', block: 'events', url: '/experiences/', title: "Women's Events and Experiences in Sacramento | Curiously Social",
     desc: 'Things to do in Sacramento for women in midlife: workshops, wellness mornings, intimate dinners and nights out. Guests welcome at select experiences.', ld: [crumbs([['Home', '/'], ['Experiences', '/experiences/']])] },
   { key: 'membership', block: 'membership', url: '/membership/', title: 'Membership Pricing | Curiously Social Sacramento',
-    desc: "Curiously Social memberships for women in midlife in the Sacramento area: Curious $80, Social $160 and Inner Circle $240 a month. See what's included.", ld: [crumbs([['Home', '/'], ['Membership', '/membership/']])] },
+    desc: "Curiously Social memberships for women in midlife in the Sacramento area: Curious $99, Social $195 and Inner Circle $295 a month. See what's included.", ld: [crumbs([['Home', '/'], ['Membership', '/membership/']])] },
   { key: 'story', block: 'story', url: '/our-story/', title: 'Our Story | Curiously Social, Sacramento',
     desc: 'Why Shereen Darwish started Curiously Social: a move, an empty house, one friend in town and breast cancer. A community for women in midlife.', ld: [crumbs([['Home', '/'], ['Our story', '/our-story/']])] },
   { key: 'apply', block: 'apply', url: '/apply/', title: 'Apply to Join | Curiously Social Sacramento',
