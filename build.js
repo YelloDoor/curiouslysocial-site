@@ -64,7 +64,7 @@ const crumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.m
 
 const PAGES = [
   { key: 'home', block: 'home', url: '/', title: 'Sacramento Social Club for Women in Midlife | Curiously Social',
-    desc: 'Make new girlfriends in Sacramento. A private members community for women in midlife, with intimate dinners, workshops and wellness experiences.', ld: [] },
+    desc: 'Make new girlfriends in Sacramento. A safe, welcoming community for women 40+ looking for connection, with dinners, workshops and wellness.', ld: [] },
   { key: 'events', block: 'events', url: '/experiences/', title: "Women's Events and Experiences in Sacramento | Curiously Social",
     desc: 'Things to do in Sacramento for women in midlife: workshops, wellness mornings, intimate dinners and nights out. Guests welcome at select experiences.', ld: [crumbs([['Home', '/'], ['Experiences', '/experiences/']])] },
   { key: 'membership', block: 'membership', url: '/membership/', title: 'Membership Pricing | Curiously Social Sacramento',
