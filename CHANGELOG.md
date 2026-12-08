@@ -2,6 +2,8 @@
 
 Newest first. Every change: date, version, one line on what changed.
 
+- 2026-12-07 · v6 · Fix: the Experiences page and other inner pages had lost the card, step and section styles since v3 (they lived inside the home page block, so only the homepage got them). The experience cards showed as squashed strips with underlined text. Those styles now sit in the shared part of src/site.html so every page gets them. No copy changes.
+
 - 2026-12-07 · v5 · Founder line on the homepage and the end of Our Story: "I couldn't find the community I was longing for, so I'm building it. Come build it with me." Founder heading now "I'm building the community I couldn't find." (was "I built").
 
 - 2026-12-07 · v4 · Keywords: "new girlfriends", "safe space", "not intimidating", "40+" and "looking for connection" (40+ only in hidden tags, visible copy says midlife). New FAQs "How do I make new girlfriends in midlife?" and "Is Curiously Social intimidating if I don't know anyone?". New home section "A safe space: Walking in alone? So is everyone else." Price removed from The 2027 Edit (card, event page, structured data, llms.txt). Everyday and Signature labels and the member price line removed from all experiences for now (her call). Link share picture is now the logo only on every page (img/share-logo.jpg), her ask. Tiers repriced: Curious $99, Social $195, Inner Circle $295 a month; Social now includes 1 everyday and 1 signature experience a month; Inner Circle: 2 everyday, 1 signature, a guest pass every month and exclusive Inner Circle experiences. Membership page intro rewritten: everyday = coffee dates, book club, hikes, meetups; signature = elevated dinners, tea parties, wellness, workshops, guest speakers (guest pass each month, VIP Inner Circle dinners).

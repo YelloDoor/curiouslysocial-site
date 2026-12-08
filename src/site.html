@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="cs-version" content="v5 2026-12-07">
+<meta name="cs-version" content="v6 2026-12-07">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="img/cs-icon.png">
 <title>Sacramento Social Club for Women in Midlife | Curiously Social</title>
@@ -306,8 +306,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 </header>
 
 <main>
-<!-- ============ HOME ============ -->
-<div data-page="home">
+<!-- shared styles: cards, steps, stats and other sections used on more than one page (moved out of the home block in v6 so every page gets them) -->
 <style>
 .hero{position:relative;min-height:min(640px,84vh);display:flex;align-items:flex-end;color:#FFFFFF;background:#111111 url(img/founder-walk.jpg) center 78%/cover}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,18,18,.84),rgba(20,18,18,.62) 50%,rgba(20,18,18,.28) 90%)}
@@ -419,6 +418,8 @@ h2{font-size:clamp(26px,3.4vw,40px)}
 @media(max-width:900px){.gw{grid-template-columns:1fr;min-height:0}.wall{order:-1;height:520px;min-height:0}}
 @media(max-width:520px){.wall{height:750px;grid-template-columns:1fr 1fr;grid-template-rows:repeat(5,minmax(0,1fr));grid-template-areas:"a h" "b c" "i i" "d e" "f g"}.wall figcaption{font-size:13px}}
 </style>
+<!-- ============ HOME ============ -->
+<div data-page="home">
 <section class="gw" aria-label="Welcome">
  <div>
   <div class="eb">Welcome to Curiously Social</div>
