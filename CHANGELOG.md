@@ -2,6 +2,8 @@
 
 Newest first. Every change: date, version, one line on what changed.
 
+- 2026-12-08 · v9 · About section on the home page rewritten to a more positive version (her edit): full life, still growing, the why (friendships that used to come built in don't just happen anymore; research links strong social connection to better health and a longer life, Holt-Lunstad 2010), elevated experiences with leading experts, "Some of the best friendships of your life are still ahead of you. All you have to do is show up curious."
+
 - 2026-12-07 · v8 · Experience cards now have visible buttons, because visitors didn't know to click the photo: open experiences (The 2027 Edit) get a "Reserve your seat" tag on the photo, in the same spot and size as the "Coming soon" tag but ink blue with white text so it reads as a button, going straight to Luma (her call); every card gets "See details" under it. Photo and title still open the experience page.
 
 - 2026-12-07 · v7 · The 2027 Edit is free (her call): "Free" on its card (home and Experiences) and a Price: Free line on its page; event structured data now says free (price 0); llms.txt says Free. Luma ticket changed to free the same night.
