@@ -2,7 +2,7 @@
 
 Newest first. Every change: date, version, one line on what changed.
 
-- 2026-12-07 · v8 · Experience cards now have visible buttons, because visitors didn't know to click the photo: open experiences (The 2027 Edit) get "Reserve your seat" straight to Luma plus "Details"; coming soon experiences get "See details". Photo and title still open the experience page.
+- 2026-12-07 · v8 · Experience cards now have visible buttons, because visitors didn't know to click the photo: open experiences (The 2027 Edit) get a "Reserve your seat" tag on the photo, in the same spot and style as the "Coming soon" tag, going straight to Luma (her call); every card gets "See details" under it. Photo and title still open the experience page.
 
 - 2026-12-07 · v7 · The 2027 Edit is free (her call): "Free" on its card (home and Experiences) and a Price: Free line on its page; event structured data now says free (price 0); llms.txt says Free. Luma ticket changed to free the same night.
 
