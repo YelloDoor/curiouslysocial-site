@@ -2,6 +2,8 @@
 
 Newest first. Every change: date, version, one line on what changed.
 
+- 2026-12-07 · v8 · Experience cards now have visible buttons, because visitors didn't know to click the photo: open experiences (The 2027 Edit) get "Reserve your seat" straight to Luma plus "Details"; coming soon experiences get "See details". Photo and title still open the experience page.
+
 - 2026-12-07 · v7 · The 2027 Edit is free (her call): "Free" on its card (home and Experiences) and a Price: Free line on its page; event structured data now says free (price 0); llms.txt says Free. Luma ticket changed to free the same night.
 
 - 2026-12-07 · v6 · Fix: the Experiences page and other inner pages had lost the card, step and section styles since v3 (they lived inside the home page block, so only the homepage got them). The experience cards showed as squashed strips with underlined text. Those styles now sit in the shared part of src/site.html so every page gets them. No copy changes.

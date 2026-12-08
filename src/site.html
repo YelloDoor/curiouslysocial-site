@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
-<meta name="cs-version" content="v7 2026-12-07">
+<meta name="cs-version" content="v8 2026-12-07">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="img/cs-icon.png">
 <title>Sacramento Social Club for Women in Midlife | Curiously Social</title>
@@ -347,6 +347,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .card .im span{font-family:'Playfair Display',serif;font-size:22px;color:var(--plum)}
 .card .when{font-size:13px;color:var(--mute);margin-top:14px}.card h3{margin:4px 0 6px;font-size:19px}.card p{margin:0;color:var(--soft);font-size:15px}
 .card:hover h3{color:var(--plum)}
+.card a{text-decoration:none;color:inherit}.card .ct{display:block}.cacts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:18px}.cacts .btn{min-height:44px;padding:0 20px;font-size:11px}.clink{font:600 12px 'Montserrat',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)!important;border-bottom:1px solid currentColor;padding-bottom:3px}.clink:hover{color:var(--plum)!important}
 .founder{display:grid;grid-template-columns:minmax(0,360px) 1fr;gap:clamp(32px,6vw,72px);align-items:center}
 .founder img{width:100%;aspect-ratio:4/5;object-fit:cover}
 .founder blockquote{font-family:'Playfair Display',serif;font-size:clamp(20px,2.3vw,24px);line-height:1.4;margin:20px 0 0;color:var(--soft)}
@@ -906,7 +907,7 @@ const EV=[
 const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const card=e=>`<a class="card" href="#event-${e.id}"><div class="im" style="${e.img?`background-image:url(${e.img})`:''}">${e.date?"":`<em class="soon">Coming soon</em>`}${e.img?'':`<span>${esc(e.t)}</span>`}</div><div class="when">${esc(e.when||"Date announced soon")}${e.price?` · $${e.price}`:""}${e.free?" · Free":""}${e.seats?` · Only ${e.seats} seats`:""}${e.guest?" · Guests welcome":""}</div><h3>${esc(e.t)}</h3>${e.tag?`<p class="etag">${esc(e.tag)}</p>`:""}<p>${esc(e.line)}</p></a>`;
+const card=e=>{const u=`/experiences/${e.id}/`;const open=e.luma&&e.date;return `<article class="card"><a class="cimg" href="${u}" tabindex="-1" aria-hidden="true"><div class="im" style="${e.img?`background-image:url(${e.img})`:''}">${e.date?"":`<em class="soon">Coming soon</em>`}${e.img?'':`<span>${esc(e.t)}</span>`}</div></a><div class="when">${esc(e.when||"Date announced soon")}${e.price?` · $${e.price}`:""}${e.free?" · Free":""}${e.seats?` · Only ${e.seats} seats`:""}${e.guest?" · Guests welcome":""}</div><a class="ct" href="${u}"><h3>${esc(e.t)}</h3>${e.tag?`<p class="etag">${esc(e.tag)}</p>`:""}<p>${esc(e.line)}</p></a><div class="cacts">${open?`<a class="btn" href="${e.luma}" target="_blank" rel="noopener">Reserve your seat</a><a class="clink" href="${u}">Details</a>`:`<a class="clink" href="${u}">See details</a>`}</div></article>`;};
 $("#homeCards").innerHTML=EV.slice(0,6).map(card).join("");
 $("#allCards").innerHTML=EV.map(card).join("");
 
